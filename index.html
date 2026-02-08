@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Budget Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>💰 Budget Tracker</h1>
+
+    <!-- Summary Section -->
+    <div class="summary">
+      <div class="card income">
+        <h3>Income</h3>
+        <p id="income">₹0</p>
+      </div>
+
+      <div class="card expense">
+        <h3>Expense</h3>
+        <p id="expense">₹0</p>
+      </div>
+
+      <div class="card balance">
+        <h3>Balance</h3>
+        <p id="balance">₹0</p>
+      </div>
+    </div>
+
+    <!-- Input Form -->
+    <div class="form">
+      <input type="text" id="description" placeholder="Description">
+      <input type="number" id="amount" placeholder="Amount">
+      <select id="type">
+        <option value="income">Income</option>
+        <option value="expense">Expense</option>
+      </select>
+      <button id="addBtn">Add Transaction</button>
+    </div>
+
+    <!-- Transactions List -->
+    <h2>Transactions</h2>
+    <ul id="transactionList" class="transactions">
+      <!-- Transactions will appear here -->
+    </ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
